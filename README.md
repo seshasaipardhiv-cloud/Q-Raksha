@@ -1,5 +1,9 @@
 # QuantumShield 🛡️
 
+[![Live Website](https://img.shields.io/badge/Live_Website-q--raksha--dashboard.onrender.com-dc6b38?style=for-the-badge)](https://q-raksha-dashboard.onrender.com)
+
+**[Launch Live Website →](https://q-raksha-dashboard.onrender.com)**
+
 **Crypto-Agile QKD-PQC Orchestration Platform** | India NQM-Aligned | TCOE Hackathon
 
 > A working, demoable quantum-secure communications system proving: CBOM scanning, real NIST PQC cryptography, physics-validated QKD simulation, AI-driven channel prediction, crypto-agile mode switching, and tamper-evident certification evidence generation.
